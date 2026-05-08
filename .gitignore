@@ -1,0 +1,12 @@
+# ffmpeg binaries — download separately (see README)
+scripts/ffmpeg/
+
+# Personal settings (auto-generated on first save)
+pith_settings.json
+
+# Claude Code local settings
+.claude/
+
+# OS
+Thumbs.db
+.DS_Store
